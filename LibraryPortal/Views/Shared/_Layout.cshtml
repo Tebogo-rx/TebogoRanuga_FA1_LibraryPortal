@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-default">
+        <div class="container-fluid">
+
+            <!-- Title -->
+            <div class="navbar-header">
+                <a class="navbar-brand" href="/Book/Index">LibraryManagement</a>
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav navbar-nav">
+                <li><a href="/Book/Index">Books</a></li>
+                <li><a href="/Book/Create">Add Book</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <div>
+        @RenderBody()
+    </div>
+
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery/jquery-3.6.0.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.min.js"></script>
+
+</body>
+</html>

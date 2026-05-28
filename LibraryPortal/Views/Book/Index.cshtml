@@ -1,0 +1,17 @@
+﻿@model List<LibraryPortal.Models.Book>
+
+@{
+    ViewBag.Title = "Book List";
+}
+
+<h2>Book List</h2>
+
+@foreach (var book in Model)
+{
+    <div>
+        <h3>@book.Title</h3>
+        <p>@book.Author</p>
+        <p>@book.Genre</p>
+        <p>@book.PublishedYear</p>
+    </div>
+}

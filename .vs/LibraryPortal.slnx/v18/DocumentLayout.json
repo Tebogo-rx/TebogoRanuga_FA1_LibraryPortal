@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|c:\\users\\tebog\\sdd-sd2024\\2026\\tebogoranuga_sld521_fa1_20231869\\tebogoranuga_sld521_fa1_20231869\\libraryportal\\libraryportal\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\viewmodels\\bookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\viewmodels\\bookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\views\\shared\\_bookcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\shared\\_bookcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\genreattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\genreattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\libraryportal\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5DBEF537-0A0E-489C-AFCF-F8E927974AE1}|LibraryPortal\\LibraryPortal.csproj|solutionrelative:libraryportal\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "web.config",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\web.config",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\web.config",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\web.config",
+              "RelativeToolTip": "LibraryPortal\\Views\\web.config",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-10T18:33:50.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenreAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\GenreAttribute.cs",
+              "RelativeDocumentMoniker": "LibraryPortal\\GenreAttribute.cs",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\GenreAttribute.cs",
+              "RelativeToolTip": "LibraryPortal\\GenreAttribute.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:49:38.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryPortal\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryPortal\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:58:33.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\ViewModels\\BookViewModel.cs",
+              "RelativeDocumentMoniker": "LibraryPortal\\ViewModels\\BookViewModel.cs",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\ViewModels\\BookViewModel.cs",
+              "RelativeToolTip": "LibraryPortal\\ViewModels\\BookViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T20:33:55.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LibraryPortal\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T19:35:53.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_BookCard.cshtml",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Shared\\_BookCard.cshtml",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\Shared\\_BookCard.cshtml",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Shared\\_BookCard.cshtml",
+              "RelativeToolTip": "LibraryPortal\\Views\\Shared\\_BookCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T19:37:50.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "LibraryPortal\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T13:50:33.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\Book\\Details.cshtml",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "LibraryPortal\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T13:50:05.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibraryPortal\\Views\\Book\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "LibraryPortal\\Views\\Book\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T13:49:25.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "LibraryPortal\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\tebog\\SDD-SD2024\\2026\\TebogoRanuga_SLD521_FA1_20231869\\TebogoRanuga_SLD521_FA1_20231869\\LibraryPortal\\LibraryPortal\\Controllers\\BookController.cs",
+              "RelativeToolTip": "LibraryPortal\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T18:29:13.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
